@@ -8,14 +8,17 @@
       rel="stylesheet"
     />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Daniel Sosa Merino — Étudiant 1ère année Bachelor Informatique & Tech" />
+    <meta name="description" content="Daniel Sosa Merino — Étudiant en 2e année de Bachelor Data Science & IA (ETNA), à la recherche d'une alternance Data / IA." />
     <title>Daniel Sosa — Portfolio</title>
     <script>
-      const saved = localStorage.getItem('ds-theme');
-      if (saved === 'dark') document.documentElement.classList.add('dark');
+      // Pose le thème avant le premier rendu pour éviter le flash
+      document.documentElement.setAttribute(
+        'data-theme',
+        localStorage.getItem('ds-theme') === 'dark' ? 'dark' : 'light',
+      );
     </script>
-    <script type="module" crossorigin src="/Portfolio/assets/index-zkDJPedM.js"></script>
-    <link rel="stylesheet" crossorigin href="/Portfolio/assets/index-B1cpDodA.css">
+    <script type="module" crossorigin src="/Portfolio/assets/index--i4z5v7i.js"></script>
+    <link rel="stylesheet" crossorigin href="/Portfolio/assets/index-CcbELRsQ.css">
   </head>
   <body>
     <div id="root"></div>
