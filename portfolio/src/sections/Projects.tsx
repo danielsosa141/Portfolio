@@ -11,8 +11,8 @@ const Projects = () => {
     <section id="projects" className="projects-section">
       <div className="work-header">
         <div>
-          <p className="sec-eyebrow">Selected Projects</p>
-          <h2 className="sec-title">Work</h2>
+          <p className="sec-eyebrow">Sélection de projets</p>
+          <h2 className="sec-title">Projets</h2>
         </div>
       </div>
 

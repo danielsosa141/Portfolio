@@ -1,7 +1,7 @@
 const Contact = () => {
   return (
     <section id="contact" className="contact-section">
-      <p className="sec-eyebrow">Rejoignez-moi</p>
+      <p className="sec-eyebrow">Contact</p>
       <div className="contact-big">
         Faites-moi <br />
         signe!
@@ -14,13 +14,15 @@ const Contact = () => {
       </div>
       <div className="contact-footer">
         <div className="contact-info">
-          <a href="mailto:daniel@example.com">danielsosa14196@gmail.com</a>
+          <a href="mailto:danielsosa14196@gmail.com">danielsosa14196@gmail.com</a>
           <br />
           Paris, France
         </div>
         <div className="social-row">
           <a
-            href="www.linkedin.com/in/daniel-sosa-b9b113214"
+            href="https://www.linkedin.com/in/daniel-sosa-b9b113214"
+            target="_blank"
+            rel="noopener noreferrer"
             className="soc-link"
           >
             LinkedIn

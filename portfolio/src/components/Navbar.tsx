@@ -2,6 +2,8 @@ import { useEffect, useState } from "react";
 
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const closeMenu = () => setMenuOpen(false);
   const [theme, setTheme] = useState<"light" | "dark">(
     () => (localStorage.getItem("ds-theme") as "light" | "dark") || "light",
   );
@@ -23,28 +25,45 @@ const Navbar = () => {
         ds.
       </a>
       <div className="nav-right">
-        <a href="#projects" className="nav-link">
-          Work
-        </a>
-        <a href="#about" className="nav-link">
-          About
-        </a>
-        <a href="#contact" className="nav-link">
-          Contact
-        </a>
+        <div
+          id="nav-links"
+          className={`nav-links ${menuOpen ? "open" : ""}`}
+          onClick={closeMenu}
+        >
+          <a href="#projects" className="nav-link">
+            Projets
+          </a>
+          <a href="#about" className="nav-link">
+            Parcours
+          </a>
+          <a href="#contact" className="nav-link">
+            Contact
+          </a>
+        </div>
         <button
           className="theme-btn"
           onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
         >
-          {theme === "dark" ? "◑" : "◐"} {theme === "dark" ? "Light" : "Dark"}
+          {theme === "dark" ? "◑" : "◐"} {theme === "dark" ? "Clair" : "Sombre"}
         </button>
         <a
           href={`${import.meta.env.BASE_URL}Daniel-Sosa-Merino.pdf`}
           download
           className="nav-cv"
         >
-          ↓ Download CV
+          ↓ <span className="cv-long">Télécharger le CV</span>
+          <span className="cv-short">CV</span>
         </a>
+        <button
+          type="button"
+          className="burger"
+          aria-label={menuOpen ? "Fermer le menu" : "Ouvrir le menu"}
+          aria-expanded={menuOpen}
+          aria-controls="nav-links"
+          onClick={() => setMenuOpen(!menuOpen)}
+        >
+          {menuOpen ? "✕" : "☰"}
+        </button>
       </div>
     </nav>
   );

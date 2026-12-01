@@ -11,7 +11,7 @@ function App() {
       </main>
       <footer className="site-footer">
         <span>© 2026 Daniel Sosa Merino</span>
-        <span>Bachelor Informatique &amp; Tech </span>
+        <span>Bachelor Data Science &amp; IA — ETNA</span>
       </footer>
     </>
   );

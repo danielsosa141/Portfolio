@@ -1,81 +1,90 @@
-const skills = [
-  "React",
-  "TypeScript",
-  "Python",
-  "Node.js",
-  "SQL",
-  "Machine Learning",
-  "NLP",
-  "Data Analysis",
-  "Figma",
-  "UI/UX",
-  "Git",
-  "Linux",
+const formations = [
+  {
+    title: "Bachelor Data Science & IA",
+    sub: "ETNA Paris — 2e année",
+    date: "2025–2028",
+  },
+  {
+    title: "L1 Sciences pour l'ingénieur",
+    sub: "Université d'Évry",
+    date: "2018–2019",
+  },
 ];
 
-const langues = ["Français", "English", "Español"];
+const skills = [
+  {
+    label: "Data & ML",
+    items: ["Python", "pandas", "scikit-learn", "SQL", "Machine Learning", "NLP"],
+  },
+  {
+    label: "Visualisation",
+    items: ["Power BI", "Streamlit", "Matplotlib", "Seaborn"],
+  },
+  { label: "Outils", items: ["Git", "Docker", "MongoDB", "Jupyter", "Linux"] },
+  { label: "Bonus", items: ["React", "TypeScript", "Figma"] },
+];
+
+const langues = ["Espagnol (natif)", "Français", "Anglais (B2)"];
 
 const About = () => {
   return (
     <section id="about" className="about-section">
       {/* LEFT */}
       <div className="about-left">
-        <p className="sec-eyebrow">My Story</p>
-        <h2 className="sec-title about-title">About</h2>
+        <p className="sec-eyebrow">Mon parcours</p>
+        <h2 className="sec-title about-title">À propos</h2>
         <div className="about-copy">
           <p>
-            Étudiant en <strong>Bachelor Informatique Tech</strong>, je suis
-            passionné par la création d'interfaces modernes et par tout ce qui
-            touche à la <strong>data et l'intelligence artificielle</strong>.
+            Je suis en 2e année de <strong>Bachelor Data Science &amp; IA</strong>{" "}
+            à l'ETNA. Ce qui me plaît dans la data, c'est le moment où un jeu de données en
+            désordre finit par répondre à une vraie question : pourquoi les
+            trains sont en retard, ce que les clients d'un supermarché achètent
+            vraiment, de quoi parle un livre.
           </p>
           <p>
-            J'aime comprendre comment les données peuvent améliorer les
-            expériences utilisateurs et créer des opportunités d'affaires — du
-            chatbot NLP au dashboard analytique.
-          </p>
-          <p>
-            Curieux et autonome, je développe mes compétences en{" "}
-            <strong>React, Python et Machine Learning</strong> en parallèle de
-            ma formation.
+            J'ai travaillé sur du machine learning, du NLP et des dashboards, et
+            je cherche maintenant une <strong>alternance</strong> pour mettre ça
+            au service d'une équipe data.
           </p>
         </div>
-        <a href="/Daniel-Sosa-Merino.pdf" download className="btn-outline">
-          Download CV ↓
+        <a
+          href={`${import.meta.env.BASE_URL}Daniel-Sosa-Merino.pdf`}
+          download
+          className="btn-outline"
+        >
+          Télécharger le CV ↓
         </a>
       </div>
 
       {/* RIGHT */}
       <div className="about-right">
-        <p className="sec-eyebrow">Experience</p>
+        <p className="sec-eyebrow">Formation</p>
         <div className="exp-list">
-          <div className="exp-row">
-            <div>
-              <div className="exp-title">Bachelor Informatique &amp; Tech</div>
-              <div className="exp-sub">EPITECH / École — 1ère année</div>
-            </div>
-            <div className="exp-date">formation 2025–2026</div>
-          </div>
-          <a href="#projects" className="exp-row exp-link">
-            <div>
-              <div className="exp-title">
-                Projets académiques{" "}
-                <span className="exp-link-label">↓ voir</span>
+          {formations.map((f) => (
+            <div key={f.title} className="exp-row">
+              <div>
+                <div className="exp-title">{f.title}</div>
+                <div className="exp-sub">{f.sub}</div>
               </div>
-              <div className="exp-sub">Chatbot, Data Analyses, TODO List </div>
+              <div className="exp-date">{f.date}</div>
             </div>
-            <div className="exp-date">2025 — 2026</div>
-          </a>
+          ))}
         </div>
 
         <div className="skills-wrap">
-          <p className="skills-label">Skills</p>
-          <div className="chips">
-            {skills.map((s) => (
-              <span key={s} className="chip">
-                {s}
-              </span>
-            ))}
-          </div>
+          <p className="skills-label">Compétences</p>
+          {skills.map((group) => (
+            <div key={group.label} className="skill-group">
+              <p className="skill-group-label">{group.label}</p>
+              <div className="chips">
+                {group.items.map((s) => (
+                  <span key={s} className="chip">
+                    {s}
+                  </span>
+                ))}
+              </div>
+            </div>
+          ))}
         </div>
 
         <div className="langues-wrap">

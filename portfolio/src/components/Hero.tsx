@@ -2,7 +2,7 @@ const Hero = () => {
   return (
     <section id="home" className="hero">
       <p className="hero-eyebrow">
-        Étudiant 1ère année · Bachelor Informatique & Tech
+        Étudiant 2e année · Bachelor Data Science &amp; IA — ETNA
       </p>
       <h1 className="hero-name">
         Daniel
@@ -11,16 +11,16 @@ const Hero = () => {
       </h1>
       <div className="hero-bottom">
         <p className="hero-desc">
-          <strong>Passionné et déterminé</strong>
+          Je transforme des données brutes en analyses et en modèles utiles :
+          nettoyage, machine learning, NLP, dashboards.
         </p>
         <div className="hero-badges">
           <span className="badge">
             <span className="badge-dot pulse"></span>
-            Disponible
+            Recherche une alternance Data / IA — démarrage avant le 16 janvier
+            2027
           </span>
-          <span className="badge">
-            Bachelor Informatique &amp; Tech · Paris
-          </span>
+          <span className="badge">1 vendredi sur 3 à l'école · Paris</span>
         </div>
       </div>
     </section>
