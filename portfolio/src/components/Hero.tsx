@@ -17,8 +17,7 @@ const Hero = () => {
         <div className="hero-badges">
           <span className="badge">
             <span className="badge-dot pulse"></span>
-            Recherche une alternance Data / IA — démarrage avant le 16 janvier
-            2027
+            Recherche une alternance Data / IA
           </span>
           <span className="badge">1 vendredi sur 3 à l'école · Paris</span>
         </div>
