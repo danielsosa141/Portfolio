@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#1e3828"/>
+  <text x="8" y="43" font-family="Syne, 'Arial Black', Arial, sans-serif" font-size="31" font-weight="800" letter-spacing="-2" fill="#e8ede3">ds</text>
+  <circle cx="51" cy="40" r="4.5" fill="#4a9a68"/>
+</svg>
