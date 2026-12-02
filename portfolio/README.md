@@ -1,6 +1,6 @@
 # Portfolio
 
-Portfolio des projets, compétences et parcours pedagogique de première année bachelor.
+Portfolio des projets, compétences et parcours pédagogique de première année bachelor.
 Construit avec React.
 
 ---

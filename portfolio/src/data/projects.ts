@@ -4,6 +4,7 @@ import yolwImg from "../assets/yolw.png";
 import tardisImg from "../assets/tardis.png";
 import nextImg from "../assets/next.png";
 import bookImg from "../assets/bookworm.png";
+import firstjobImg from "../assets/firstjob.png";
 
 export type Project = {
   id: number;
@@ -34,11 +35,11 @@ export const projects: Project[] = [
   },
   {
     id: 2,
-    title: "Job Aggregator — Plateforme d'offres d'emploi",
+    title: "firstJob — Plateforme d'offres d'emploi",
     subtitle: "Offres d'emploi issues de l'API WeLoveDevs, analysées dans des dashboards",
     school: "Projet d'école · 2025–2026",
     github: "https://github.com/danielsosa141/Job-Aggregator",
-    // TODO(Daniel) : image
+    image: firstjobImg,
     status: "completed",
     tags: ["Python", "API", "MongoDB", "Dashboard", "IA"],
     description:
