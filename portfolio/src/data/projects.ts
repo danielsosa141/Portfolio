@@ -35,10 +35,11 @@ export const projects: Project[] = [
   },
   {
     id: 2,
-    title: "firstJob — Plateforme d'offres d'emploi",
-    subtitle: "Offres d'emploi issues de l'API WeLoveDevs, analysées dans des dashboards",
+    title: "firstJob - Plateforme d'offres d'emploi",
+    subtitle:
+      "Offres d'emploi issues de l'API WeLoveDevs, analysées dans des dashboards",
     school: "Projet d'école · 2025–2026",
-    github: "https://github.com/danielsosa141/Job-Aggregator",
+    github: "https://github.com/danielsosa141/firstjob",
     image: firstjobImg,
     status: "completed",
     tags: ["Python", "API", "MongoDB", "Dashboard", "IA"],
@@ -112,8 +113,7 @@ export const projects: Project[] = [
   {
     id: 8,
     title: "TODO List — Full-Stack",
-    subtitle:
-      "Application de gestion de tâches en React, Node.js et MySQL",
+    subtitle: "Application de gestion de tâches en React, Node.js et MySQL",
     school: "Projet d'école · 2025–2026",
     github: "https://github.com/danielsosa141/E-TODO",
     status: "completed",
